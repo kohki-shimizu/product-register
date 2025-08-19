@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "4567:4567"
+    # 変更を即反映したいならコメントアウトを外す
+    # volumes:
+    #   - .:/app
+    # tty: true
+    # stdin_open: true
